@@ -1,0 +1,1 @@
+This program is a rewrite of https://github.com/gmegidish/dangerous-dave-re/blob/master/src/decompress.c .
